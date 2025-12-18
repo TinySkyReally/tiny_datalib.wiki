@@ -21,3 +21,5 @@ function tiny_datalib:give/item/macro {with:"entity @s", data:"SelectedItem"}
 * `-1`: Invalid Item ID.
 * `-2`: Invalid Item Count.
 * `-3`: Execution context is not a player.
+
+---
