@@ -15,8 +15,8 @@ Calculates the Euclidean distance between two entities via their UUIDs.
 Detects the block an entity is looking at. 
 * **Range:** Any.
 * **Usage:** `function tiny_datalib:raycast/block {range:<range>,notfound:<notfound>}`
-* **<range>:** Maximum Range
-* **<notfound>:** Return value if no block wasn't found
+* **range:** Maximum Range
+* **notfound:** Return value if no block wasn't found
 
 *The result is returned by the function again (execute store result to get the value).*
 
